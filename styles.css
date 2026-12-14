@@ -1,0 +1,39 @@
+body {
+  font-family: 'Prompt', sans-serif;
+  background-color: #f1f5f9;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* สลับแสดงผลแต่ละหน้าจอ */
+.page-view {
+  display: none;
+}
+
+.page-view.active {
+  display: flex;
+}
+
+/* เส้นเลเซอร์สแกน QR Code */
+.scan-line {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #38bdf8, transparent);
+  box-shadow: 0 0 12px #38bdf8;
+  animation: scanMove 2.2s ease-in-out infinite;
+}
+
+@keyframes scanMove {
+  0% { top: 12%; }
+  50% { top: 86%; }
+  100% { top: 12%; }
+}
